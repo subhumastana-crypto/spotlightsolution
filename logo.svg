@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80">
+  <rect width="300" height="80" fill="#0A192F"/>
+  <!-- Spotlight beam -->
+  <path d="M40 70 L20 30 L60 30 Z" fill="#444" />
+  <circle cx="40" cy="30" r="15" fill="#FFD700" opacity="0.8" />
+  <path d="M40 30 L100 70 L-20 70 Z" fill="url(#beam-grad)" opacity="0.3" />
+  
+  <!-- Rising Chart -->
+  <rect x="70" y="50" width="10" height="20" fill="#FF8C00" />
+  <rect x="85" y="40" width="10" height="30" fill="#FFA500" />
+  <rect x="100" y="30" width="10" height="40" fill="#FFD700" />
+  <rect x="115" y="15" width="10" height="55" fill="#FFFF00" />
+  
+  <!-- Text -->
+  <text x="140" y="50" font-family="Arial, sans-serif" font-weight="bold" font-size="24" fill="#FFFFFF">SpotlightSolution</text>
+  
+  <defs>
+    <linearGradient id="beam-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#FFD700;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+</svg>
